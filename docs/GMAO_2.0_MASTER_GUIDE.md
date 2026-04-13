@@ -1,7 +1,7 @@
 # GMAO 2.0 - MASTER PROJECT GUIDE
 ## Complete 6-Month Implementation Roadmap
 
-**Student:** Wassim BEN AMOR  
+**Student:** Abderrahmen REKIK  
 **Supervisor:** M. Fahmi KALLEL  
 **Company:** EDI Solutions - Sfax  
 **Duration:** 26 weeks (February - August 2026)
@@ -164,7 +164,7 @@ cd C:\Projects\GMAO2.0
 
 # Initialize Git
 git init
-git config user.name "Wassim BEN AMOR"
+git config user.name "Abderrahmen REKIK"
 git config user.email "your.email@example.com"
 
 # Create .gitignore
@@ -1021,7 +1021,7 @@ Markdown format for easy updates.
 ### Development Environment
 ```bash
 # Clone repository
-git clone https://github.com/wassimbenAmor/GMAO2.0.git
+git clone https://github.com/abdourekik/GMAO2.0.git
 cd GMAO2.0
 
 # Start infrastructure
@@ -1702,7 +1702,7 @@ git rebase develop
 
 ## 🎯 FINAL MESSAGE
 
-Wassim, this is an ambitious and exceptional project! Here's how to succeed:
+This is an ambitious and exceptional project! Here's how to succeed:
 
 ### Success Formula
 
@@ -1788,11 +1788,11 @@ Provide step-by-step instructions with all commands.
 **Remember:** This project will be challenging, but it's absolutely achievable!
 You have all the guidance you need. Trust the process, stay consistent, and don't hesitate to ask for help.
 
-**Bonne chance Wassim! Let's build something amazing! 🚀**
+**Bonne chance! Let's build something amazing! 🚀**
 
 ---
 
 *Document Version: 1.0*
 *Last Updated: February 9, 2026*
 *Author: Claude AI Assistant*
-*For: Wassim BEN AMOR - GMAO 2.0 Project*
+*For: Abderrahmen REKIK - GMAO 2.0 Project*

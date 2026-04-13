@@ -701,5 +701,5 @@ curl -X POST http://localhost:5164/api/auth/login \
 ---
 
 **Created:** February 2026
-**Author:** Wassim BEN AMOR & Abderrahmen
+**Author:** Abderrahmen REKIK
 **Project:** GMAO 2.0 - PFE

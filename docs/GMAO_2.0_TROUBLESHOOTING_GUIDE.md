@@ -1104,4 +1104,4 @@ When something doesn't work:
 
 *Troubleshooting Guide v1.0*
 *Last Updated: February 9, 2026*
-*For: Wassim BEN AMOR - GMAO 2.0 Project*
+*For: Abderrahmen REKIK - GMAO 2.0 Project*

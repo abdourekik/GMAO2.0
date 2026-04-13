@@ -1,7 +1,7 @@
 # GMAO 2.0 - QUICK START GUIDE
 ## Get Up and Running in 24 Hours!
 
-**Welcome Wassim! 👋**
+**Welcome Abderrahmen! 👋**
 
 This guide will help you get started immediately. Follow these steps in order.
 
@@ -115,7 +115,7 @@ cd C:\Projects\GMAO2.0
 
 # Initialize git
 git init
-git config user.name "Wassim BEN AMOR"
+git config user.name "Abderrahmen REKIK"
 git config user.email "your.email@example.com"
 
 # Connect to GitHub
@@ -677,7 +677,7 @@ git push origin --tags
 **Right now, copy and paste this:**
 
 ```
-Hi Claude! I'm Wassim BEN AMOR, working on GMAO 2.0 project.
+Hi Claude! I'm Abderrahmen REKIK, working on GMAO 2.0 project.
 
 I've completed reading the Quick Start Guide and Master Guide.
 
@@ -731,7 +731,7 @@ Remember:
 
 *Quick Start Guide v1.0*
 *Created: February 9, 2026*
-*For: Wassim BEN AMOR*
+*For: Abderrahmen REKIK*
 *Project: GMAO 2.0*
 
 **Next Steps:**

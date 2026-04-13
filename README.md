@@ -1127,14 +1127,14 @@ You should see notifications for the equipment and work order creation!
 <tr>
 <td align="center" width="50%">
 
-<img src="https://via.placeholder.com/150" alt="Wassim" style="border-radius: 50%; width: 150px; height: 150px;">
+<img src="https://via.placeholder.com/150" alt="Abderrahmen" style="border-radius: 50%; width: 150px; height: 150px;">
 
-### **Wassim BEN AMOR**
-**Lead Developer** | 3rd Year Computer Science
+### **Abderrahmen REKIK**
+**Lead Developer** | Computer Science Student
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/wassimbenAmor)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/wassimbenamor)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:wassim.benamor@iit.tn)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/abdourekik)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abderrahmen-rekik-16bb6036a)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rekikabderrahmen52@gmail.com)
 
 **Responsibilities:**
 - System architecture design
@@ -1143,38 +1143,13 @@ You should see notifications for the equipment and work order creation!
 - Event-driven architecture
 - API Gateway configuration
 - DevOps and infrastructure
+- Frontend development
 
 **Technologies:**
 - ASP.NET Core 8/9, C# 12
 - Entity Framework Core
 - RabbitMQ, SQL Server, MongoDB
-- Docker, YARP, JWT
-
-</td>
-<td align="center" width="50%">
-
-<img src="https://via.placeholder.com/150" alt="Abderrahmen" style="border-radius: 50%; width: 150px; height: 150px;">
-
-### **Abderrahmen**
-**Technical Advisor** | 4th Year Computer Science
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/abderrahmen)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/abderrahmen)
-
-**Contributions:**
-- Architecture review and best practices
-- Code quality improvement guidance
-- Testing strategy and implementation
-- Performance optimization advice
-- Security audit and recommendations
-- Mentorship and knowledge transfer
-
-**Expertise:**
-- Clean Architecture patterns
-- CQRS and DDD
-- Microservices best practices
-- Cloud-native applications
-- .NET performance tuning
+- Docker, YARP, JWT, React
 
 </td>
 </tr>
@@ -1331,7 +1306,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ```
 MIT License
 
-Copyright (c) 2026 Wassim BEN AMOR
+Copyright (c) 2026 Abderrahmen REKIK
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -1353,7 +1328,7 @@ Special thanks to:
 - **Institut International de Technologie Sfax** for academic support and resources
 - **EDI Solutions** for industrial mentorship and real-world insights
 - **M. Fahmi KALLEL** for project supervision and guidance
-- **Abderrahmen** for technical mentorship and code reviews
+- **Open Source Community** for technical inspiration and best practices
 - **Microsoft** for excellent .NET ecosystem and documentation
 - **Open Source Community** for amazing libraries and tools
 
@@ -1372,9 +1347,9 @@ Special thanks to:
 
 ### 💬 Get in Touch
 
-**Technical Questions:** Open an issue on [GitHub](https://github.com/wassimbenAmor/GMAO-2.0/issues)
-**Email:** wassim.benamor@iit.tn
-**LinkedIn:** [Wassim Ben Amor](https://linkedin.com/in/wassimbenamor)
+**Technical Questions:** Open an issue on [GitHub](https://github.com/abdourekik/GMAO2.0/issues)
+**Email:** rekikabderrahmen52@gmail.com
+**LinkedIn:** [Abderrahmen Rekik](https://www.linkedin.com/in/abderrahmen-rekik-16bb6036a)
 
 ### 🌟 Star This Project
 
@@ -1392,13 +1367,13 @@ _Screenshots will be added as the frontend application is developed_
 
 ---
 
-**Made with ❤️ and ☕ by Wassim BEN AMOR & Abderrahmen**
+**Made with ❤️ and ☕ by Abderrahmen REKIK**
 
-**Institut International de Technologie Sfax | February 2026**
+**April 2026**
 
-[![GitHub Stars](https://img.shields.io/github/stars/wassimbenAmor/GMAO-2.0?style=social)](https://github.com/wassimbenAmor/GMAO-2.0)
-[![GitHub Forks](https://img.shields.io/github/forks/wassimbenAmor/GMAO-2.0?style=social)](https://github.com/wassimbenAmor/GMAO-2.0/fork)
-[![GitHub Watchers](https://img.shields.io/github/watchers/wassimbenAmor/GMAO-2.0?style=social)](https://github.com/wassimbenAmor/GMAO-2.0)
+[![GitHub Stars](https://img.shields.io/github/stars/abdourekik/GMAO2.0?style=social)](https://github.com/abdourekik/GMAO2.0)
+[![GitHub Forks](https://img.shields.io/github/forks/abdourekik/GMAO2.0?style=social)](https://github.com/abdourekik/GMAO2.0/fork)
+[![GitHub Watchers](https://img.shields.io/github/watchers/abdourekik/GMAO2.0?style=social)](https://github.com/abdourekik/GMAO2.0)
 
 **© 2026 GMAO 2.0. All rights reserved.**
 

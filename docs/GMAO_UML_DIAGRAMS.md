@@ -2,7 +2,7 @@
 ## Complete Architecture Design with PlantUML
 
 **Project:** GMAO 2.0  
-**Student:** Wassim BEN AMOR  
+**Student:** Abderrahmen REKIK  
 **Date:** February 9, 2026
 
 ---
