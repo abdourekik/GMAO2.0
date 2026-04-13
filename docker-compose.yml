@@ -1,0 +1,80 @@
+services:
+
+  # SQL SERVER - Main Database
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: gmao-sqlserver
+    hostname: sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=YourStrong@Passw0rd
+      - MSSQL_PID=Developer
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver-data:/var/opt/mssql
+    networks:
+      - gmao-network
+    restart: unless-stopped
+
+  # MONGODB - Document Database
+  mongodb:
+    image: mongo:7.0
+    container_name: gmao-mongodb
+    hostname: mongodb
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=root
+      - MONGO_INITDB_ROOT_PASSWORD=mongopassword123
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb-data:/data/db
+    networks:
+      - gmao-network
+    restart: unless-stopped
+
+  # REDIS - Cache
+  redis:
+    image: redis:7-alpine
+    container_name: gmao-redis
+    hostname: redis
+    command: redis-server --requirepass redispassword123 --appendonly yes
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - gmao-network
+    restart: unless-stopped
+
+  # RABBITMQ - Message Broker
+  rabbitmq:
+    image: rabbitmq:3.12-management-alpine
+    container_name: gmao-rabbitmq
+    hostname: rabbitmq
+    environment:
+      - RABBITMQ_DEFAULT_USER=guest
+      - RABBITMQ_DEFAULT_PASS=guest
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+    networks:
+      - gmao-network
+    restart: unless-stopped
+
+networks:
+  gmao-network:
+    driver: bridge
+    name: gmao-network
+
+volumes:
+  sqlserver-data:
+    name: gmao-sqlserver-data
+  mongodb-data:
+    name: gmao-mongodb-data
+  redis-data:
+    name: gmao-redis-data
+  rabbitmq-data:
+    name: gmao-rabbitmq-data

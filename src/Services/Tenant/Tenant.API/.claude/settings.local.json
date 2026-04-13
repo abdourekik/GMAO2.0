@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"D:\\\\GMAO2.0\\\\src\\\\Services\\\\Audit\\\\audit-service\\\\Audit.API\" && dotnet build 2>&1)",
+      "Bash(cd \"D:\\\\GMAO2.0\\\\src\\\\Services\\\\Integration\\\\Integration.API\" && dotnet build 2>&1)"
+    ]
+  }
+}
