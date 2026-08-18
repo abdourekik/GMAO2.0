@@ -3,6 +3,7 @@ using Microsoft.Extensions.Logging;
 using Planning.Domain.Entities;
 using Planning.Domain.Enums;
 using Planning.Domain.Events;
+using Planning.Domain.Scheduling;
 using Planning.Infrastructure.Data;
 using Planning.Infrastructure.Messaging;
 
@@ -102,7 +103,7 @@ public class ScheduleExecutionJob
             // Update schedule
             schedule.LastExecutedAt = DateTime.UtcNow;
             schedule.ExecutionCount++;
-            schedule.NextExecutionAt = CalculateNextExecution(schedule);
+            schedule.NextExecutionAt = RecurrenceCalculator.NextExecution(schedule);
 
             // Publish schedule executed event
             var scheduleEvent = new ScheduleExecutedEvent
@@ -127,25 +128,5 @@ public class ScheduleExecutionJob
             execution.ErrorMessage = ex.Message;
             _logger.LogError(ex, "Failed to execute schedule {ScheduleId}", schedule.Id);
         }
-    }
-
-    private DateTime? CalculateNextExecution(MaintenanceSchedule schedule)
-    {
-        if (schedule.LastExecutedAt == null)
-        {
-            return schedule.StartDate;
-        }
-
-        var lastExecution = schedule.LastExecutedAt.Value;
-
-        return schedule.RecurrencePattern switch
-        {
-            RecurrencePattern.Daily => lastExecution.AddDays(schedule.RecurrenceInterval),
-            RecurrencePattern.Weekly => lastExecution.AddDays(7 * schedule.RecurrenceInterval),
-            RecurrencePattern.Monthly => lastExecution.AddMonths(schedule.RecurrenceInterval),
-            RecurrencePattern.Quarterly => lastExecution.AddMonths(3 * schedule.RecurrenceInterval),
-            RecurrencePattern.Yearly => lastExecution.AddYears(schedule.RecurrenceInterval),
-            _ => null
-        };
     }
 }
