@@ -13,7 +13,7 @@ GMAO 2.0 is a next-generation Computer-Aided Maintenance Management (CMMS) platf
 - Message Broker: RabbitMQ with topic-based routing
 - Databases: SQL Server (primary), MongoDB (documents), PostgreSQL (time-series), Redis (cache)
 - Authentication: ASP.NET Identity with JWT tokens
-- Planned: Python 3.11 FastAPI for AI/ML services (not yet implemented)
+- AI: AI.API calls Groq's hosted `llama-3.3-70b-versatile` over HTTP. There is no Python service and no trained model.
 
 ## Architecture
 
@@ -29,12 +29,20 @@ ServiceName/
 ```
 
 **Current Services:**
-- **Identity Service** (port 5164): Authentication, authorization, user/tenant management using ASP.NET Identity
-- **Equipment Service** (port 5279): Asset/equipment lifecycle management
-- **WorkOrder Service** (port 5280): Work order and maintenance task management
-- **Notification Service** (port 5281): Notifications (implementation in progress)
+- **Identity** (5164): Authentication, authorization, user/tenant management using ASP.NET Identity
+- **Analytics** (5019): Cross-service KPIs; reads Equipment, WorkOrder and Inventory databases through read-only contexts
+- **Equipment** (5279): Asset/equipment lifecycle management
+- **WorkOrder** (5280): Work order and maintenance task management
+- **Notification** (5281): Notifications over MongoDB, fanned out to browsers via SignalR
+- **Inventory** (5282): Spare parts, suppliers, stock movements
+- **Planning** (5284): Preventive maintenance schedules, executed by a Hangfire job
+- **Document** (5285): File storage against MinIO
+- **Tenant** (5286): Tenant settings, subscriptions, feature flags
+- **Audit** (5287): Audit log and security events in MongoDB; consumes every event
+- **Integration** (5288): Outbound webhooks, email templates, exports
+- **AI** (5289): Groq-backed chat, work-order suggestion, equipment analysis
 
-**Planned Services:** Analytics, Planning, Inventory, Tenant, Billing, Document, Integration, Audit, AI (Python)
+**Not built:** Billing, Kubernetes manifests, ERP integrations, mobile app.
 
 ### API Gateway Routing
 
@@ -305,19 +313,20 @@ Technician: tech@gmao.com / Tech@123
 ## Project Status
 
 **Implemented:**
-- Infrastructure setup (Docker Compose for SQL Server, MongoDB, Redis, RabbitMQ)
-- API Gateway with YARP routing
-- Identity Service with ASP.NET Identity and JWT
-- Equipment Service with CRUD operations
-- WorkOrder Service basic implementation
-- Notification Service (partial)
-- RabbitMQ event publishing and consumption
+- Infrastructure via Docker Compose (SQL Server, MongoDB, Redis, RabbitMQ)
+- API Gateway with YARP routing: 13 routes across 12 clusters
+- All 12 services above, each with EF Core or MongoDB persistence, Serilog,
+  correlation-ID and global-exception middleware, and health endpoints
+- RabbitMQ event publishing (19 routing keys) with three consumers
+- React front end: 17 pages, role-guarded routes, SignalR notifications
+- Unit tests for the Planning recurrence rules, run by GitHub Actions
 
-**In Progress:**
-- Additional microservices (Analytics, Planning, Inventory, etc.)
-- AI/ML Python service with FastAPI
-- Frontend React application
-- Kubernetes deployment manifests
+**Known gaps:**
+- No transactional outbox: a service can commit and then fail to publish
+- Tenant filtering is per query, not an EF Core global query filter
+- Only the recurrence rules are covered by tests
+- Services are not containerised; only the infrastructure is
+- 14 transitive dependencies carry published security advisories
 
 **Planned:**
 - Multi-tenant billing and subscription management
