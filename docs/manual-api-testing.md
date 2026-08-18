@@ -1,5 +1,9 @@
 # GMAO 2.0 - Complete Testing Guide
 
+> **Manual walkthrough, not an automated test suite.** These are curl/Postman
+> steps for exercising the running services by hand. Automated tests live in
+> `tests/` and run in CI.
+
 Comprehensive step-by-step guide for testing all microservices in the GMAO (Gestion de Maintenance Assistée par Ordinateur) 2.0 system.
 
 ---

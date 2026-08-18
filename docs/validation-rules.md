@@ -1,5 +1,9 @@
 # FluentValidation Test Guide
 
+> **Manual walkthrough, not an automated test suite.** These are the
+> FluentValidation rules for Equipment, WorkOrder and Identity, with example
+> requests to check each one by hand. Automated tests live in `tests/`.
+
 This document provides test cases to verify that FluentValidation is working correctly across all services.
 
 ## 🎯 Overview
